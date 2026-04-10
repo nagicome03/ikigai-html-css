@@ -1,31 +1,50 @@
 /* Aquí vas a crear tus estilos CSS y mediaqueries */
 
-*, 
+*,
 *:after,
 *:before {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    text-decoration: none;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
 }
-body{
-    font-size: 100%;
-    list-style-type: none;
-}
-
-:root{
-    --gradient-lila: radial-gradient(55.69% 113.53% at 50% 50%, #FFF 0%, #FFF7E1 20%, #F8B1CC 50%, #E977A1 80%, #8A61C7 100%);
-    --primary-color: #8A61C7;
-    --primary-button-shadow: 0 20px 40px 0 rgba(138, 97, 199, 0.25);
-    --neutral-color:#524346;
-    --secondary-color: #DF527C;
-    --footer-gradient: linear-gradient(180deg, #FFF 32.69%, rgba(233, 119, 161, 0.20) 98.56%);
-    --circle-gradient: linear-gradient(135deg, #E977A1, #a855f7);
-    --primary-font: 'Newsreader', serif;
-    --secondary-font: "Manrope", sans-serif;
+body {
+  font-size: 100%;
+  list-style-type: none;
 }
 
+:root {
+  --gradient-lila: radial-gradient(
+    55.69% 113.53% at 50% 50%,
+    #fff 0%,
+    #fff7e1 20%,
+    #f8b1cc 50%,
+    #e977a1 80%,
+    #8a61c7 100%
+  );
+  --primary-color: #8a61c7;
+  --primary-button-shadow: 0 20px 40px 0 rgba(138, 97, 199, 0.25);
+  --neutral-color: #524346;
+  --secondary-color: #df527c;
+  --footer-gradient: linear-gradient(
+    180deg,
+    #fff 32.69%,
+    rgba(233, 119, 161, 0.2) 98.56%
+  );
+  --circle-gradient: linear-gradient(135deg, #e977a1, #a855f7);
+  --primary-font: "Newsreader", serif;
+  --secondary-font: "Manrope", sans-serif;
+}
 
-body{
-    color: var(--neutral-color);
+body {
+  color: var(--neutral-color);
+}
+
+header {
+  display: flex;
+  width: 80rem;
+  height: 5.5rem;
+  padding: 1.75rem 0;
+  justify-content: center;
+  align-items: center;
 }
