@@ -42,9 +42,8 @@ body {
 
 header {
   display: flex;
-  width: 80rem;
-  height: 5.5rem;
   padding: 1.75rem 0;
   justify-content: center;
   align-items: center;
+  background-color: #fff;
 }
