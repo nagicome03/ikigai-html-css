@@ -13,3 +13,12 @@ body{
     list-style-type: none;
 }
 
+:root{
+    --gradient-lila: radial-gradient(55.69% 113.53% at 50% 50%, #FFF 0%, #FFF7E1 20%, #F8B1CC 50%, #E977A1 80%, #8A61C7 100%);
+    --primary-color: #8A61C7;
+    --primary-button-shadow: 0 20px 40px 0 rgba(138, 97, 199, 0.25);
+    --neutral-color:#524346;
+    --secondary-color: #DF527C;
+    --footer-gradient: linear-gradient(180deg, #FFF 32.69%, rgba(233, 119, 161, 0.20) 98.56%);
+    --circle-gradient: linear-gradient(135deg, #E977A1, #a855f7);
+}
