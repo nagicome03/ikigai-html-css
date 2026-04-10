@@ -21,6 +21,8 @@ body{
     --secondary-color: #DF527C;
     --footer-gradient: linear-gradient(180deg, #FFF 32.69%, rgba(233, 119, 161, 0.20) 98.56%);
     --circle-gradient: linear-gradient(135deg, #E977A1, #a855f7);
+    --primary-font: 'Newsreader', serif;
+    --secondary-font: "Manrope", sans-serif;
 }
 
 
