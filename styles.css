@@ -57,4 +57,13 @@ header {
     background-position: center;
     background-size: cover;
     height:120rem;
+    position:relative;
+}
+
+.hero-circle{
+    position: absolute;
+    top:22%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    width:592px;
 }
