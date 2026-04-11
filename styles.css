@@ -47,14 +47,3 @@ header {
   align-items: center;
   background-color: #fff;
 }
-
-
-.hero{
-    display: flex;
-    flex-direction: column;
-    background-image: url(./images/hero\ background.svg);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    height:120rem;
-}
