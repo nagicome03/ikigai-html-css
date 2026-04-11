@@ -106,6 +106,20 @@ flex-direction: column;
 justify-content: center;
 align-items: center;
 
+/*Texto dentro del boton*/
+color: #FFF;
+text-align: center;
+font-family: Manrope;
+font-size: 1.125rem;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+letter-spacing: 0.1125rem;
+
+/* resetear estilo boton predeterminado*/
+border:none;
+outline: none;
+
 border-radius: 0.75rem;
 background: var(--primary-color);
 box-shadow: var(--primary-button-shadow);
