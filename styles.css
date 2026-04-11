@@ -48,13 +48,84 @@ header {
   background-color: #fff;
 }
 
+.hero {
+  display: flex;
+  flex-direction: column;
+  background-image: url(./images/hero\ background.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 120rem;
+  position: relative;
+}
 
-.hero{
+.hero-circle {
+  position: absolute;
+  top: 22%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 592px;
+}
+
+h1,
+h2 {
+  font-family: var(--primary-font);
+}
+
+.hero h1 {
+  position: absolute;
+  font-style: italic;
+  font-weight: 300;
+  font-size: 10.5rem;
+  text-align: center;
+  width: 58.25rem;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+}
+
+.hero p {
+  color: var(--neutral-color);
+  text-align: center;
+  font-family: Manrope;
+  font-size: 2.125rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  position:absolute;
+  transform: translate(-50%, -50%);
+  left: 50%;
+  top:40%;
+}
+
+.hero button{
     display: flex;
-    flex-direction: column;
-    background-image: url(./images/hero\ background.svg);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    height:120rem;
+width: 28.5rem;
+padding: 1.25rem 3rem;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+/*Texto dentro del boton*/
+color: #FFF;
+text-align: center;
+font-family: Manrope;
+font-size: 1.125rem;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+letter-spacing: 0.1125rem;
+
+/* resetear estilo boton predeterminado*/
+border:none;
+outline: none;
+
+border-radius: 0.75rem;
+background: var(--primary-color);
+box-shadow: var(--primary-button-shadow);
+
+position: absolute;
+transform: translate(-50%, -50%);
+  left: 50%;
+  top:47%;
 }
