@@ -85,47 +85,87 @@ h2 {
 }
 
 .hero p {
-  color: var(--neutral-color);
   text-align: center;
   font-family: Manrope;
   font-size: 2.125rem;
   font-style: normal;
   font-weight: 400;
   line-height: normal;
-  position:absolute;
+  position: absolute;
   transform: translate(-50%, -50%);
   left: 50%;
-  top:40%;
+  top: 40%;
 }
 
-.hero button{
-    display: flex;
-width: 28.5rem;
-padding: 1.25rem 3rem;
-flex-direction: column;
-justify-content: center;
-align-items: center;
+.hero button {
+  display: flex;
+  width: 28.5rem;
+  padding: 1.25rem 3rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 
-/*Texto dentro del boton*/
-color: #FFF;
-text-align: center;
-font-family: Manrope;
-font-size: 1.125rem;
-font-style: normal;
-font-weight: 300;
-line-height: normal;
-letter-spacing: 0.1125rem;
+  /*Texto dentro del boton*/
+  color: #fff;
+  text-align: center;
+  font-family: Manrope;
+  font-size: 1.125rem;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+  letter-spacing: 0.1125rem;
 
-/* resetear estilo boton predeterminado*/
-border:none;
-outline: none;
+  /* resetear estilo boton predeterminado*/
+  border: none;
+  outline: none;
 
-border-radius: 0.75rem;
-background: var(--primary-color);
-box-shadow: var(--primary-button-shadow);
+  border-radius: 0.75rem;
+  background: var(--primary-color);
+  box-shadow: var(--primary-button-shadow);
 
-position: absolute;
-transform: translate(-50%, -50%);
+  position: absolute;
+  transform: translate(-50%, -50%);
   left: 50%;
-  top:47%;
+  top: 47%;
 }
+
+main {
+  width: 43.375rem;
+  margin: 5.5rem auto;
+}
+
+.about h2 {
+  color: var(--primary-color);
+  font-size: 2.25rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: 1.88rem;
+}
+
+.about p {
+  font-family: Manrope;
+  font-size: 1.125rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.about-img {
+  display: flex;
+  width: 25.10094rem;
+  height: 25.10094rem;
+  padding: 5.20013rem 5.75688rem 5.21331rem 5.71906rem;
+  justify-content: center;
+  align-self: center;
+  margin-top: 6.25rem;
+
+  border-radius: 624.9375rem;
+  box-shadow: 0 0 50px 22px rgba(233, 119, 161, 0.35);
+}
+
