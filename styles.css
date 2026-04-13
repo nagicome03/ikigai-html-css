@@ -227,31 +227,39 @@ article {
 
 article button {
   display: flex;
-  padding: 1.25rem 3rem;
-  flex-direction: column;
+  padding: 1.25rem 2rem;
+  flex-direction: row;
   justify-content: center;
   align-items: center;
-  width: 13.625rem;
+  min-width: 13.625rem;
 
   /* resetear estilo boton predeterminado*/
   border: none;
   outline: none;
 
-  color:#fff;
+  color: #fff;
   border-radius: 0.75rem;
   background: #8a61c7;
   box-shadow: 0 20px 40px 0 rgba(138, 97, 199, 0.25);
+
+  text-align: center;
+  font-family: Manrope;
+  font-size: 1.125rem;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+  letter-spacing: 0.1125rem;
 }
 
-.steps-container{
-    display: flex;
-    gap:1.25rem;
-    align-items: flex-end;
+.steps-container {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-end;
 }
 
-footer{
-    display: flex;
-    justify-content: center;
-    margin-top: 24.75rem;
-    margin-bottom: 4rem;
+footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 24.75rem;
+  margin-bottom: 4rem;
 }
