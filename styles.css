@@ -169,17 +169,25 @@ main {
   box-shadow: 0 0 50px 22px rgba(233, 119, 161, 0.35);
 }
 
-.diagram{
-    display: flex;
-    flex-direction: column;
-    gap:1.88rem;
-    margin-top: 11.56rem;
+.diagram {
+  display: flex;
+  flex-direction: column;
+  gap: 1.88rem;
+  margin-top: 11.56rem;
 }
 
 .diagram h2 {
   color: var(--secondary-color);
   font-size: 2.25rem;
   font-style: italic;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.diagram p {
+  font-family: Manrope;
+  font-size: 1.125rem;
+  font-style: normal;
   font-weight: 400;
   line-height: normal;
 }
