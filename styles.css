@@ -169,3 +169,76 @@ main {
   box-shadow: 0 0 50px 22px rgba(233, 119, 161, 0.35);
 }
 
+.diagram {
+  display: flex;
+  flex-direction: column;
+  gap: 1.88rem;
+  margin-top: 11.56rem;
+}
+
+.diagram h2 {
+  color: var(--secondary-color);
+  font-size: 2.25rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.diagram p {
+  font-family: Manrope;
+  font-size: 1.125rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 1.88rem;
+  margin-top: 11.56rem;
+}
+
+.steps h2 {
+  color: var(--primary-color);
+  font-size: 2.25rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: normal;
+}
+
+article h3 {
+  color: var(--secondary-color);
+  text-align: center;
+  font-family: Manrope;
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 2.8125rem;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.69rem;
+}
+
+article button {
+  display: flex;
+  padding: 1.25rem 3rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 13.625rem;
+
+  /* resetear estilo boton predeterminado*/
+  border: none;
+  outline: none;
+
+  color:#fff;
+  border-radius: 0.75rem;
+  background: #8a61c7;
+  box-shadow: 0 20px 40px 0 rgba(138, 97, 199, 0.25);
+}
