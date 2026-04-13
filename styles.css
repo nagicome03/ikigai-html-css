@@ -222,6 +222,7 @@ article {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 0.69rem;
 }
 
 article button {
