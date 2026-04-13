@@ -218,8 +218,26 @@ article h3 {
 }
 
 article {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+article button {
+  display: flex;
+  padding: 1.25rem 3rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 13.625rem;
+
+  /* resetear estilo boton predeterminado*/
+  border: none;
+  outline: none;
+
+  color:#fff;
+  border-radius: 0.75rem;
+  background: #8a61c7;
+  box-shadow: 0 20px 40px 0 rgba(138, 97, 199, 0.25);
 }
