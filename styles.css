@@ -207,4 +207,12 @@ main {
   line-height: normal;
 }
 
-
+article h3 {
+  color: var(--secondary-color);
+  text-align: center;
+  font-family: Manrope;
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 2.8125rem;
+}
