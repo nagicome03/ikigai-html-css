@@ -216,3 +216,10 @@ article h3 {
   font-weight: 400;
   line-height: 2.8125rem;
 }
+
+article {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
