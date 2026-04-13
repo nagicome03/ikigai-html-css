@@ -191,3 +191,20 @@ main {
   font-weight: 400;
   line-height: normal;
 }
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 1.88rem;
+  margin-top: 11.56rem;
+}
+
+.steps h2 {
+  color: var(--primary-color);
+  font-size: 2.25rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: normal;
+}
+
+
